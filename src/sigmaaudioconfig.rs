@@ -1,6 +1,6 @@
 //! SigmaAudioConfig - Audio Configuration Manager
 //!
-//! Inspired by PipeWire audio configuration and pro audio tools, this module provides
+//! SigmaOS-native component
 //! comprehensive audio configuration including device selection, latency tuning, and
 //! audio routing.
 
