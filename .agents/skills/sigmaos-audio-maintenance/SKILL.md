@@ -1,6 +1,6 @@
 ---
 name: sigmaos-audio-maintenance
-description: Maintain SigmaOS-audio (system): Maintain SigmaOS-audio implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-audio (system): Maintain SigmaOS-audio implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-audio Maintenance & Parity Skill
