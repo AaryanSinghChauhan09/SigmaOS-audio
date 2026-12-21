@@ -1,6 +1,6 @@
 # SigmaOS-audio Component Wiki
 
-SigmaOS SigmaOS-audio component
+Audio stack component for SigmaOS — currently a minimal scaffold; see STATUS.md for maturity
 
 ## Overview
 
