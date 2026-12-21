@@ -25,12 +25,12 @@ Use this skill whenever modifying `SigmaOS-audio` code, tests, manifests, or doc
 
 ## 2. Current Status
 
-- **Working State:** Implemented — see STATUS.md
-- **Maturity:** See STATUS.md
+- **Working State:** Scaffold — minimal implementation, not yet feature-complete
+- **Maturity:** Scaffold
 - **Test Evidence:** 3 cargo #[test] cases; see STATUS.md for verification evidence
 - **Next Milestone:** See STATUS.md §1 and wiki REMAINING_WORK.md backlog
 - **CI Workflows:** see .github/workflows/
-- **Git State:** `main` @ 9361b3c; uncommitted changes present
+- **Git State:** `main` @ 2a63072
 
 ## 3. Rules & Guidelines
 
