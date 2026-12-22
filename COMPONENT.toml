@@ -4,6 +4,10 @@ description = "Audio stack component for SigmaOS — currently a minimal scaffol
 tier=1
 language="rust"
 
+[contract]
+provides = []
+depends_on = ["SigmaOS-system"]
+
 [maturity]
 status = "Scaffold"
 test_evidence = "cargo test"
