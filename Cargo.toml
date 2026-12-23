@@ -4,7 +4,7 @@ version="0.2.0"
 edition="2021"
 license="GPL-3.0-or-later"
 repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-audio"
-description="Audio stack component for SigmaOS — currently a PipeWire+PulseAudio audio control CLI (pactl backend)"
+description="Audio control for SigmaOS — pactl/wpctl-style CLI over PipeWire/PulseAudio: sink/source listing, volume, mute, default-device routing, server info"
 [[bin]]
 name="sigmaos-audio"
 path="src/main.rs"
