@@ -1,13 +1,14 @@
 [component]
 name="SigmaOS-audio"
-description = "Audio stack component for SigmaOS — currently a minimal scaffold; see STATUS.md for maturity"
+description = "Audio control for SigmaOS — pactl/wpctl-style CLI over PipeWire/PulseAudio: sink/source listing, volume, mute, default-device routing, server info"
 tier=1
 language="rust"
 
 [contract]
-provides = []
+provides = ["sigmaos-audio", "audio-control"]
 depends_on = ["SigmaOS-system"]
 
 [maturity]
-status = "Scaffold"
+status = "Implemented"
+next_milestone = "wpctl-native backend (no pactl dependency), per-app stream volume, UCM profile switching"
 test_evidence = "cargo test"

@@ -24,9 +24,11 @@
 
 ## What's next
 
-- **Declared maturity:** `Scaffold`
+- **Declared maturity:** `Implemented`
+- **Next milestone:** wpctl-native backend (no pactl dependency), per-app stream volume, UCM profile switching
 - **Test evidence:** cargo test
-- Implement the declared `[contract] provides` surface with real, tested code — no placeholders (see AGENTS.md).
+- Declared next milestone: wpctl-native backend (no pactl dependency), per-app stream volume, UCM profile switching
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 <!-- sigmaos-whats-next:end -->

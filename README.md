@@ -1,10 +1,34 @@
 # SigmaOS-audio
 
-- **Description:** Audio stack component for SigmaOS — currently a minimal scaffold; see STATUS.md for maturity
-- **Language:** rust · **Maturity:** Scaffold
-- **Implementation:** Rust crate — 1 source file(s), ~56 non-empty LOC
+- **Description:** Audio control for SigmaOS — pactl/wpctl-style CLI over PipeWire/PulseAudio: sink/source listing, volume, mute, default-device routing, server info
+- **Language:** rust · **Maturity:** Implemented
+- **Implementation:** Rust crate — 1 source file(s), ~470 non-empty LOC
 - **Tests:** inline/unit tests detected
+- **Provides:** `sigmaos-audio`, `audio-control`
 - **Depends on:** `SigmaOS-system`
+
+## CLI
+
+```
+sigmaos-audio — SigmaOS audio control (PipeWire/PulseAudio backend)
+
+USAGE:
+    sigmaos-audio sinks                     List output devices
+    sigmaos-audio sources                   List input devices
+    sigmaos-audio volume <target> [arg]     Volume: get | set N | +N | -N (percent)
+    sigmaos-audio mute <target> [mode]      Mute: toggle | on | off | get
+    sigmaos-audio default-sink <target>     Set default output
+    sigmaos-audio default-source <target>   Set default input
+    sigmaos-audio info                      Server information
+    sigmaos-audio --help | --version
+
+<target> = pactl index, exact name, or unique name/description substring.
+Requires a running PipeWire/PulseAudio server (pactl backend).
+```
+
+## Next milestone
+
+wpctl-native backend (no pactl dependency), per-app stream volume, UCM profile switching
 
 ## Test evidence
 
@@ -14,13 +38,14 @@ cargo test
 
 ```sh
 cargo build --release
-cargo run --release --
+cargo run --release -- --help
 # or install: cargo install --path .
 ```
 
 ## What's next
 
-- Implement the declared `[contract] provides` surface with real, tested code — no placeholders (see AGENTS.md).
+- Declared next milestone: wpctl-native backend (no pactl dependency), per-app stream volume, UCM profile switching
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 ## Build & Test
