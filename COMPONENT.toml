@@ -1,6 +1,7 @@
 [component]
 name="SigmaOS-audio"
 description = "Audio control for SigmaOS — pactl/wpctl-style CLI over PipeWire/PulseAudio: sink/source listing, volume, mute, default-device routing, server info"
+license = "GPL-3.0-or-later"
 tier=1
 language="rust"
 
