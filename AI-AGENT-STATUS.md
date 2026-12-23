@@ -7,11 +7,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-audio
-- **Description:** Audio stack component for SigmaOS — currently a minimal scaffold; see STATUS.md for maturity
-- **Implementation:** Rust — 1 source file(s), ~56 LOC + 1 shell script(s), ~78 LOC
-- **Language:** rust · **Maturity:** Scaffold
+- **Description:** Audio control for SigmaOS — pactl/wpctl-style CLI over PipeWire/PulseAudio: sink/source listing, volume, mute, default-device routing, server info
+- **Implementation:** Rust — 1 source file(s), ~470 LOC + 1 shell script(s), ~78 LOC
+- **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: regenerate README from component state (2026-12-23)
+- **Last commit:** docs: fix stale build instructions and generated docs (2026-12-23)
 - **Working tree:** clean
 
 ## Connection status
@@ -20,14 +20,16 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Unpushed commits:** 0
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
-- **Provides:** —
+- **Provides:** sigmaos-audio, audio-control
 - **Depends on:** SigmaOS-system
 
 ## What's next
 
-- **Declared maturity:** `Scaffold`
+- **Declared maturity:** `Implemented`
+- **Next milestone:** wpctl-native backend (no pactl dependency), per-app stream volume, UCM profile switching
 - **Test evidence:** cargo test
-- Implement the declared `[contract] provides` surface with real, tested code — no placeholders (see AGENTS.md).
+- Declared next milestone: wpctl-native backend (no pactl dependency), per-app stream volume, UCM profile switching
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 ## AI agent rules for future development
