@@ -1,6 +1,6 @@
 # SigmaOS-audio Component Wiki
 
-Audio stack component for SigmaOS — currently a minimal scaffold; see STATUS.md for maturity
+Audio control for SigmaOS — pactl/wpctl-style CLI over PipeWire/PulseAudio: sink/source listing, volume, mute, default-device routing, server info
 
 ## Overview
 

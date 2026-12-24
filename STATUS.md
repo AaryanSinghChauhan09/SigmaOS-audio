@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Audio stack component for SigmaOS — currently a minimal scaffold; see STATUS.md for maturity
+- **Description:** Audio control for SigmaOS — pactl/wpctl-style CLI over PipeWire/PulseAudio: sink/source listing, volume, mute, default-device routing, server info
 - **Category / Domain:** `system` (CLI Utilities, Coreutils, Developer Tools & Libraries)
 - **Primary Language:** `Rust` · **Source Files:** 1 (55 non-empty LOC) · **Dedicated Test Files:** 0
 - **Rust Safety Guard (`#![forbid(unsafe_code)]`):** Yes
