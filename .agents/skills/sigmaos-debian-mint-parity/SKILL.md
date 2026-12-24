@@ -11,7 +11,7 @@ Apply this skill when aligning `SigmaOS-audio` (`CLI Utilities, Coreutils, Devel
 
 - **Debian Benchmark:** Debian `coreutils` / `util-linux` / `debianutils` POSIX/SUSv4 flag, exit-code, and manpage discipline
 - **Linux Mint Benchmark:** Linux Mint clear human-readable diagnostics, `--help`/`--json` consistency, and safe defaults
-- **Contract:** `provides`: none · `depends_on`: `SigmaOS-system`
+- **Contract:** `provides`: `sigmaos-audio`, `audio-control` · `depends_on`: `SigmaOS-system`
 
 ## 2. Packaging, FHS & Identity Rules
 
